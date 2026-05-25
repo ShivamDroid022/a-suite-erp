@@ -1,0 +1,13 @@
+{
+  "welcomeTitle": "Bienvenido a A-Suite ERP",
+  "welcomeSubtitle": "Una base limpia para su sistema de planificación de recursos empresariales.",
+  "dashboardLink": "Abrir panel",
+  "dashboardTitle": "Panel ERP",
+  "dashboardSubtitle": "Su visión general del negocio en un solo lugar.",
+  "overview": "Resumen",
+  "sales": "Ventas",
+  "finance": "Finanzas",
+  "operations": "Operaciones",
+  "users": "Usuarios",
+  "description": "Un ERP moderno para gestionar finanzas, ventas, operaciones y flujos de trabajo del equipo."
+}

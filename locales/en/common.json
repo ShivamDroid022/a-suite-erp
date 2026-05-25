@@ -1,0 +1,13 @@
+{
+  "welcomeTitle": "Welcome to A-Suite ERP",
+  "welcomeSubtitle": "A clean foundation for your enterprise resource planning system.",
+  "dashboardLink": "Open Dashboard",
+  "dashboardTitle": "ERP Dashboard",
+  "dashboardSubtitle": "Your core business overview in one place.",
+  "overview": "Overview",
+  "sales": "Sales",
+  "finance": "Finance",
+  "operations": "Operations",
+  "users": "Users",
+  "description": "A modern ERP system to manage finance, sales, operations, and team workflows."
+}
